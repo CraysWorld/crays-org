@@ -1,6 +1,8 @@
 # CRAYS Org
 
-Source repository for the CRAYS Association website at [crays.org](https://crays.org). The root preserves the original static website/mirror source; this is separate from the exact later AWS release composition.
+The [CRAYS Association website](https://crays.org) introduces the association and provides multilingual information, community and ecosystem directories, and account entry.
+
+This repository contains its website pages, APIs and supporting tools. The page index below helps readers explore the content by topic.
 
 ## Source navigation
 
